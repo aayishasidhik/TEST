@@ -1,0 +1,7 @@
+/* src/index.css */
+body {
+  background: linear-gradient(to bottom right, #f8fafc, #ffffff);
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
